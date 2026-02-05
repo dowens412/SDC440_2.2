@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="SDC440_2.2_GP" mvid="ff9d8dd73dfe4844951dd281bd977e7c">
+  <java-to-managed>
+    <entry java-name="crc64e45c2d5cf066f8e7/MainActivity" managed-name="SDC440_2._2_GP.MainActivity, SDC440_2.2_GP" managed-type-token-id="33554441" />
+    <entry java-name="crc64e45c2d5cf066f8e7/MainApplication" managed-name="SDC440_2._2_GP.MainApplication, SDC440_2.2_GP" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64e45c2d5cf066f8e7/MainActivity" managed-name="SDC440_2._2_GP.MainActivity, SDC440_2.2_GP" managed-type-token-id="33554441" />
+    <entry java-name="crc64e45c2d5cf066f8e7/MainApplication" managed-name="SDC440_2._2_GP.MainApplication, SDC440_2.2_GP" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>

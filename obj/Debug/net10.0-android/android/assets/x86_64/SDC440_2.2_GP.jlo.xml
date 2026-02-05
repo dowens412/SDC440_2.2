@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64e45c2d5cf066f8e7" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="SDC440_2._2_GP.MainActivity, SDC440_2.2_GP">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64e45c2d5cf066f8e7" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="SDC440_2._2_GP.MainApplication, SDC440_2.2_GP" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="SDC440_2.2_GP" module-name="SDC440_2.2_GP.dll">
+    <type assembly-qualified-name="SDC440_2._2_GP.MainActivity, SDC440_2.2_GP, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="sdc440_2._2_gp.MainActivity" java-key="crc64e45c2d5cf066f8e7.MainActivity" managed-key="SDC440_2._2_GP.MainActivity" partial-assembly-qualified-name="SDC440_2._2_GP.MainActivity, SDC440_2.2_GP" />
+    <type assembly-qualified-name="SDC440_2._2_GP.MainApplication, SDC440_2.2_GP, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="sdc440_2._2_gp.MainApplication" java-key="crc64e45c2d5cf066f8e7.MainApplication" managed-key="SDC440_2._2_GP.MainApplication" partial-assembly-qualified-name="SDC440_2._2_GP.MainApplication, SDC440_2.2_GP" />
+  </acw-types>
+</api>
